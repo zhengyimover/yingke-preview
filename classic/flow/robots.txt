@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Sitemap: https://zhengyimover.github.io/yingke-preview/classic/flow/sitemap.xml
